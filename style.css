@@ -1,0 +1,63 @@
+.moduloA{
+    background-color: aqua;
+border-radius: 150px 150px 150px 150px;
+box-shadow: 10px 10px 10px ;
+padding:1,5% ;
+transition: 1s;
+}
+
+.moduloA:hover{
+color:crimson
+
+
+
+}
+.moduloB{
+    display: flex;
+    align-items: flex-start;
+    background-color: rgb(219, 26, 42);
+    position: absolute;
+    right: 0;
+    border-bottom:5px solid  green  ;
+    padding: 2,5%;
+    gap: 1rem;
+    transition:0,3s;
+}
+
+.moduloB:hover{
+color: darkturquoise;
+
+}
+.moduloC{
+    background-color: blue;
+    height: 30%;
+}
+.moduloD{
+    background-color: chocolate;
+    transition: 0,2s;
+}
+
+.moduloD:active{
+transform: translate(0px, 3px);
+background-color: chartreuse;
+}
+.moduloE{
+    background-color: cornflowerblue;
+    border-radius: 140px 150px 150px 150px;
+    transition:0,5s ;
+}
+
+.moduloE:hover{
+transform: scale(1.15);
+
+}
+.moduloF{
+    background-color: darkcyan;
+    display: flex;
+}
+
+body{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
